@@ -1,15 +1,20 @@
 Welcome to the TEAM404 wiki!
 
+*  [ Project Problem Description](https://github.com/CMPUT301F21T27/TEAM404/wiki/Project-Problem-descriptoin)
+* Professor: 
+*  Dr. Ken Wong <kenw@cs.ualberta.ca>
+* TA: 
+*  Michael Przystupa <przystup@ualberta.ca>
+
 # 
 Team members
-> 
-lantian   
-hb2   
-weitong   
-abagui   
-bolun1   
-pcheng1  
-> Project user story
+* Lantian Zhao <lantian@ualberta.ca>
+* Hongyang Bai <hb2@ualberta.ca>
+* Iris Du      <weitong@ualberta.ca>
+* Andrei Bagui <abagui@ualberta.ca>
+* Aaron Zhang  <bolun1@ualberta.ca>
+* Peng Cheng   <pcheng1@ualberta.ca> 
+
 
 
 # 
