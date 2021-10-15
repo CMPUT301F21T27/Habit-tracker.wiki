@@ -1,0 +1,1 @@
+![Storyboard Sequences part 2](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Project%20Part%202/Storyboard%20Sequences.drawio.png)
