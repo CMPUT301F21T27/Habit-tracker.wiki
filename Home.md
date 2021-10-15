@@ -19,8 +19,11 @@ Team members
 
 # 
 Project Part 2 
-> [Product Backlog](https://github.com/CMPUT301F21T27/TEAM404/projects/1)
->![Mockup part2](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Project%20Part%202/User%20Interface%20Mockup.svg)
+* [Product Backlog](https://github.com/CMPUT301F21T27/TEAM404/projects/1)
+
+* [Mockup part2](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Project%20Part%202/User%20Interface%20Mockup.svg)
+
+* [CRC Card](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Project%20Part%202/CRC%20card.svg)
 
 
 # 
