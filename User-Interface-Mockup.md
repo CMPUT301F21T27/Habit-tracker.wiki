@@ -1,0 +1,1 @@
+[Mockup](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Project%20Part%202/mockup.png)
