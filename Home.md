@@ -27,6 +27,7 @@ Project Part 2
 # 
 Project Part 3
 * [StoryBoard Sequences part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/StoryBoard-sequence)
+* [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/wiki/UML-diagram)
 
 # 
 Project Part 4 
