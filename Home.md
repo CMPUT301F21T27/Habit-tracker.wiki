@@ -32,6 +32,7 @@ Project Part 3
 * [StoryBoard Sequences part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/StoryBoard-sequence)
 
 * [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/wiki/UML-diagram)
+* [MockUp part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/Mockup)
 
 # 
 Project Part 4 
