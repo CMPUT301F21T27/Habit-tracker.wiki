@@ -22,12 +22,15 @@ Project Part 2
 * [StoryBoard Sequences part 2](https://github.com/CMPUT301F21T27/TEAM404/wiki/Storyboard-Sequences-part-2)
 
 * [CRC Card](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Project%20Part%202/CRC%20card.svg)
+
 * [User Interface Mockup part 2](https://github.com/CMPUT301F21T27/TEAM404/wiki/User-Interface-Mockupocjkup)
 
 # 
 Project Part 3
 * [Product Backlog](https://github.com/CMPUT301F21T27/TEAM404/projects/1)
+
 * [StoryBoard Sequences part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/StoryBoard-sequence)
+
 * [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/wiki/UML-diagram)
 
 # 
