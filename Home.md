@@ -35,7 +35,7 @@ Project Part 3
 * [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/wiki/UML-diagram)
 * [MockUp part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/Mockup)
 
-* [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/plan)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/Plan-for-Project-part-3)
 
 # 
 Project Part 4 
