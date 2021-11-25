@@ -24,7 +24,7 @@ Project Part 2
 * [CRC Card](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Project%20Part%202/CRC%20card.svg)
 
 * [User Interface Mockup part 2](https://github.com/CMPUT301F21T27/TEAM404/wiki/User-Interface-Mockupocjkup)
-* [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/plan)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/Plan-for-Project-part-2)
 
 # 
 Project Part 3
