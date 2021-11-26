@@ -38,5 +38,5 @@ Project Part 4
 * [StoryBoard Sequences part 3]In progress
 * [UML Diagram]In progress
 * [MockUp part 4]In progress
-* [Sprint Planning and Reviews]In progress
+* [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/Plan-for-Project-part-4:-Due-Nov-29th)
 
