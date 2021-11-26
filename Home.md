@@ -41,3 +41,9 @@ Project Part 3
 
 # 
 Project Part 4 
+* [Product Backlog]In progress
+
+* [StoryBoard Sequences part 3]In progress
+* [UML Diagram]In progress
+* [MockUp part 4]In progress
+* [Sprint Planning and Reviews]In progress
