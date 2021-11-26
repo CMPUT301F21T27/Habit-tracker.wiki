@@ -22,6 +22,6 @@
 - Update Project GitHub Website
 - Update UML Diagram
 - Update storyboard & mockup
-- Testing
+- Test case
 - Check for errors and bugs 
 - Prepare for presentation after finished
