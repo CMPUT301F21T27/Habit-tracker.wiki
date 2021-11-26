@@ -1,6 +1,4 @@
-### CMPUT 301 - Fall 2021 - Team 27
-
-## Welcome to the TEAM404 wiki!
+# CMPUT 301 - Fall 2021 - Team 27: Welcome to the TEAM404 wiki!
 
 *  [ Project Problem Description](https://github.com/CMPUT301F21T27/TEAM404/wiki/Project-Problem-descriptoin)
 * Professor: Dr. Ken Wong 
