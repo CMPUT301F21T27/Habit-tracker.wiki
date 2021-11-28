@@ -1,24 +1,25 @@
 ### **How We Meet**
 - Lab - Every week on Wednesday in person
 - Online via Discord
-- 10+ Hours
+- Individual Connection between members
+- 10+ Hours total
 
 ### **Progress Made With Each Meeting**
-- Oct 20: Tasks of user stories were divided 
-- Oct 27: General user interface created, application switcher present and works without content
-- Nov 3: Login activity mostly done and connected to firebase, able to add habit and implement some of the features locally, habit events (Maps and Camera) mostly implemented locally
+- Oct 20: Tasks of user stories were divided, not yet started on application 
+- Oct 27: General user interface created, application switcher present and works with each page being blank. Login/signup started.
+- Nov 3: Login activity mostly done and connected to firebase, able to add habit and implement some features (add, delete, calendar, days of week etc.) locally, habit events (Maps, Camera, Commenting) mostly implemented locally, with minor bugs to be resolved.
 
 ### **Work Assigned**
-- Hongyang, Lantian & Andrei: Habit user stories
-- Iris: Login & Signup
-- Peng & Aaron: Habit event user stories (Peng: Map Activity, Aaron: Camera Activity)
+- Hongyang, Lantian & Andrei: Habit user stories (US 01.01.01 to US 01.06.01 for part 3)
+- Iris: Login & Signup (US 03.01.01)
+- Peng & Aaron: Habit event user stories (US 02.02.01 to US 02.04.01 for part 3) (Peng: Map Activity, Aaron: Camera Activity)
 - Hongyang, Lantian & Aaron: UML Diagram
-- Iris: UI Mockup
-- Peng & Andrei: Storyboard Sequence
+- Iris: Update UI Mockup
+- Peng: Update Storyboard Sequence
 
 ### **Todo for Part 4** 
-- Hongyang & Lantian: Finish remaining habit user stories (Visual Indicator, Home Page)
-- Peng & Aaron: Connect Habit Event with Firebase
+- Hongyang & Lantian: Finish remaining habit user stories (Visual Indicator, Home Page etc.)
+- Peng & Aaron: Connect Habit Event with Firebase, finish remaining user stories, bug fixes
 - Andrei: Habit following & Sharing
 
 
