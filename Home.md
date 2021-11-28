@@ -36,7 +36,7 @@ Project Part 3
 Project Part 4 
 * [Product Backlog]In progress
 * [StoryBoard Sequences part 3]In progress
-* [UML Diagram]In progress
+* [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Team404%20UML%20Part4.png)
 * [MockUp part 4]In progress
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/Plan-for-Project-part-4:-Due-Nov-29th)
 
