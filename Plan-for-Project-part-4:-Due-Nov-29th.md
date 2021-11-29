@@ -14,8 +14,10 @@
 - Peng & Aaron: Finish Habit Events (US 02.05.01 to US 02.06.01), Connect to firebase and upload camera images to storage, fix bugs
 - Andrei: Habit following and Sharing (US 05.01.01 to US 05.03.01)
 - Hongyang, Lantian & Aaron: UML Diagram
+- Aaron: Update Product Backlog, update Wiki
 - Iris: UI Mockup, Application UI Enhancements
 - Andrei: Storyboard Sequence
+- Peng, Hongyang, Lantian: Intent and unit test
 - All team members: Check for errors and bugs, prepare for presentation after done
 
 ### **Nov 24 - Nov 29(deadline at 4pm): To Do**
