@@ -33,7 +33,7 @@ Project Part 2
 Project Part 3
 * [Product Backlog](https://github.com/CMPUT301F21T27/TEAM404/projects/1)
 * [StoryBoard Sequences part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/StoryBoard-sequence-part-3)
-* [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/wiki/UML-diagram)
+* [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Part%203/UML.drawio.png)
 * [User Interface Mockup part 3](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Part%203/_work.drawio.png)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/Plan-for-Project-part-3:-Due-Nov-5th)
 
