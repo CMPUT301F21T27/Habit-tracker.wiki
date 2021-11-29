@@ -14,6 +14,10 @@ Team members
 * Aaron Zhang  <bolun1@ualberta.ca>
 * Peng Cheng   <pcheng1@ualberta.ca> 
 
+# 
+Our Application
+* Application Name: Happy Habits
+* Functionalities: You must sign up for an account. After that you may log in. When logged in, there are 4 options on your bottom bar switcher. You may edit some account information and change your password with Accounts tab. Home page will show your public events, along with a progress bar showing how much of the events have been done. Subscribe page shows the habit and habit events of the people that you subscribe, along with notifications, which allows you to accept or reject subscription requests from others. My habits page will allow you to add/edit/delete your personal habits, habit information and habit events, which you can take a photo, record a location and write a comment to support your habit event.
 
 
 # 
