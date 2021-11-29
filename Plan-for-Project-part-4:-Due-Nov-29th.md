@@ -17,7 +17,7 @@
 - Aaron: Update Product Backlog, update Wiki
 - Iris: UI Mockup, Application UI Enhancements
 - Andrei: Storyboard Sequence
-- Peng, Hongyang, Lantian: Intent and unit test
+- Peng, Hongyang & Lantian: Intent and unit test
 - All team members: Check for errors and bugs, prepare for presentation after done
 
 ### **Nov 24 - Nov 29(deadline at 4pm): To Do**
