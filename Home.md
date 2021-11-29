@@ -34,7 +34,7 @@ Project Part 3
 * [Product Backlog](https://github.com/CMPUT301F21T27/TEAM404/projects/1)
 * [StoryBoard Sequences part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/StoryBoard-sequence)
 * [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/wiki/UML-diagram)
-* [MockUp part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/Mockup)
+* [User Interface Mockup part 3](https://github.com/CMPUT301F21T27/TEAM404/wiki/Mockup)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/Plan-for-Project-part-3:-Due-Nov-5th)
 
 # 
@@ -42,6 +42,6 @@ Project Part 4
 * [Product Backlog](https://github.com/CMPUT301F21T27/TEAM404/projects/1)
 * [StoryBoard Sequences part 4](https://github.com/CMPUT301F21T27/TEAM404/wiki/StoryBoard-sequence-part-4)
 * [UML Diagram](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Part%204/Team404%20UML%20Part4.png)
-* [MockUp part 4]In progress
+* [User Interface Mockup part 4](https://github.com/CMPUT301F21T27/TEAM404/wiki/Mockup-UI-part-4)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F21T27/TEAM404/wiki/Plan-for-Project-part-4:-Due-Nov-29th)
 
