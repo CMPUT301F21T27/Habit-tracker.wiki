@@ -1,1 +1,1 @@
-![StoryBoard sequence](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Part%204/StoryboardUpdated-Storyboard-Andrei-edits.drawio.png)
+![StoryBoard sequence](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Part%204/Storyboard%20Sequences-Storyboard-Andrei-edits.drawio.png)
