@@ -7,12 +7,12 @@ CMPUT 301 - Fall 2021 - Team 27
 
 # 
 Team members
+* Peng Cheng   <pcheng1@ualberta.ca>  
 * Lantian Zhao <lantian@ualberta.ca>
 * Hongyang Bai <hb2@ualberta.ca>
 * Iris Du      <weitong@ualberta.ca>
 * Andrei Bagui <abagui@ualberta.ca>
 * Aaron Zhang  <bolun1@ualberta.ca>
-* Peng Cheng   <pcheng1@ualberta.ca> 
 
 # 
 Our Application
