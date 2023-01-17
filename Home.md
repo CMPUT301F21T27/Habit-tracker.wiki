@@ -1,5 +1,5 @@
 # Welcome to the TEAM404 wiki!
-
+![Mockup UI part 4](https://github.com/CMPUT301F21T27/TEAM404/blob/master/doc/Wiki/Part%204/Mockup.jpg)
 
 CMPUT 301 - Fall 2021 - Team 27  
 * Professor: Dr. Ken Wong <kenw@cs.ualberta.ca>
